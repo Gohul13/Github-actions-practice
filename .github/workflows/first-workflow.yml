@@ -17,4 +17,4 @@ jobs:
           node-version: 20
 
       - name: Run application
-        run: npm start
+        run: npm start 

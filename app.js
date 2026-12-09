@@ -1,5 +1,5 @@
 
-function calculate(a, b) {
+functon calculate(a, b) {
     return a + b;
 }
 
