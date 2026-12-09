@@ -7,5 +7,5 @@ Learning CI/CD using GitHub Actions.
 - Jobs
 - Steps 
 - Runners
-- Docker build
 - Automated testing 
+- Docker build
