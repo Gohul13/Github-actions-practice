@@ -1,17 +1,20 @@
-name : Github action 
 
-on : [push]
+name: Node.js CI Pipeline
+
+on: [push]
 
 jobs:
-  first-job:
-    runs-on : ubuntu-latest
-  
+  run-application:
+    runs-on: ubuntu-latest
+
     steps:
-      - name : Welcome
-        run : echo "Welcome to Github Actions"  
+      - name: Checkout source code
+        uses: actions/checkout@v4
 
-      - name : CheckDate 
-        run : Date=$(date)
+      - name: Setup Node.js
+        uses: actions/setup-node@v4 
+        with:
+          node-version: 22
 
-      - name : Git version
-        run : git --version
+      - name: Run application
+        run: npm start 
