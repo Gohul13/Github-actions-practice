@@ -2,10 +2,10 @@
 
 Learning CI/CD using GitHub Actions.
 
-## Topics
+## Topics ## 
 - Workflows
 - Jobs
-- Steps
+- Steps 
 - Runners
 - Docker build
 - Automated testing 
