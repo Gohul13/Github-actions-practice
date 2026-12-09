@@ -1,0 +1,17 @@
+name : Github action 
+
+on : [push]
+
+jobs:
+  first-job:
+    runs-on : ubuntu-latest
+  
+    steps:
+      - name : Welcome
+        run : echo "Welcome to Github Actions"  
+
+      - name : CheckDate 
+        run : Date=$(date)
+
+      - name : Git version
+        run : git --version
