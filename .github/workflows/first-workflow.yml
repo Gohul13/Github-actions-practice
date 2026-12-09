@@ -16,5 +16,8 @@ jobs:
         with:
           node-version: 20
 
+      - name: Check npm version
+        run: npm -v   
+
       - name: Run application
         run: npm start 
