@@ -1,9 +1,12 @@
 
-function calculate(a, b) {
-    return a + b;
-}
+const express = require("express");
 
-const result = calculate(10, 20);
+const app = express();
 
-console.log("Application is running!");
-console.log("Result:", result);
+app.get("/", (req, res) => {
+    res.send("Hello from GitHub Actions!");
+});
+
+app.listen(3000, () => {
+    console.log("Server running on port 3000");
+});
