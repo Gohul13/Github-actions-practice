@@ -22,3 +22,5 @@ jobs:
       - name: Run Automated Tests
         run: npm test
     
+      - name: Build Docker Image
+        run: docker build -t my-node-app . 
